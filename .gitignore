@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+env/
+venv/
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs & Reports
+reports/allure-results/
+reports/junit-*.xml
+reports/report-*.html
+*.log
+
+# Debug artifacts
+debug_*.png
+screenshots/
+
+# Claude
+.claude/
+
+# Large binaries
+*.dmg
+*.zip
+
+# JetBrains plugin
+claude-code-jetbrains-plugin*
